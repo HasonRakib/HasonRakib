@@ -1,14 +1,12 @@
-# Hey, I'm Hason 👾
+# Hey, I'm Hason
 
 I build things. Weird things, complex things, things that probably shouldn't work but do.
 
-I'm a backend-leaning developer who thinks in systems — I'd rather spend an hour designing the architecture than jump straight into code. 
+I'm a backend-leaning developer who thinks in systems. I'd rather spend an hour designing the architecture than jump straight into code. 
 
 Frontend? I'll survive. Design? Please send help.
 
----
-
-## 🛠️ What I work with
+## What I work with
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
@@ -19,21 +17,14 @@ Frontend? I'll survive. Design? Please send help.
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-CC785C?style=flat-square&logo=anthropic&logoColor=white)
 
----
-
 The portfolio is still growing. The interesting projects are coming
----
 
-## 🎮 When I'm not coding
+## When I'm not coding
 
 Warhammer. Comics. Video games. Probably thinking about a project idea I'll start at midnight.
 
----
-
-## 📬 Find me
+## Find me
 
 [![Email](https://img.shields.io/badge/Email-aryamparakib@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:aryamparakib@gmail.com)
-
----
 
 *Kampala, Uganda 🇺🇬*
