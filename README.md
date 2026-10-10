@@ -2,9 +2,7 @@
 
 I build things. Weird things, complex things, things that probably shouldn't work but do.
 
-I'm a backend-leaning developer who thinks in systems. I'd rather spend an hour designing the architecture than jump straight into code. 
-
-Frontend? I'll survive. Design? Please send help.
+I'm a backend-leaning developer who thinks in systems.
 
 ## What I work with
 
@@ -18,10 +16,6 @@ Frontend? I'll survive. Design? Please send help.
 ![Claude](https://img.shields.io/badge/Claude-CC785C?style=flat-square&logo=anthropic&logoColor=white)
 
 The portfolio is still growing. The interesting projects are coming
-
-## When I'm not coding
-
-Warhammer. Comics. Video games. Probably thinking about a project idea I'll start at midnight.
 
 ## Find me
 
